@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:42:10.356487+00:00",
+  "generated_at": "2026-11-30T23:48:05.572223+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -39,13 +39,13 @@
       "pos": 3,
       "name": "NOVA UNITED",
       "pts": "16",
-      "played": "7",
+      "played": "8",
       "wins": "5",
       "draws": "1",
-      "losses": "1",
-      "for": "23",
-      "against": "12",
-      "gd": "11",
+      "losses": "2",
+      "for": "25",
+      "against": "17",
+      "gd": "8",
       "is_home_team": true
     },
     {
@@ -63,8 +63,22 @@
       "is_home_team": false
     },
     {
-      "team_id": 30197,
+      "team_id": 30194,
       "pos": 5,
+      "name": "SCHIERATISSIMI",
+      "pts": "13",
+      "played": "8",
+      "wins": "4",
+      "draws": "1",
+      "losses": "3",
+      "for": "30",
+      "against": "22",
+      "gd": "8",
+      "is_home_team": false
+    },
+    {
+      "team_id": 30197,
+      "pos": 6,
       "name": "MONIGO FC",
       "pts": "12",
       "played": "7",
@@ -74,20 +88,6 @@
       "for": "19",
       "against": "23",
       "gd": "-4",
-      "is_home_team": false
-    },
-    {
-      "team_id": 30194,
-      "pos": 6,
-      "name": "SCHIERATISSIMI",
-      "pts": "10",
-      "played": "7",
-      "wins": "3",
-      "draws": "1",
-      "losses": "3",
-      "for": "25",
-      "against": "20",
-      "gd": "5",
       "is_home_team": false
     },
     {
@@ -219,6 +219,19 @@
   ],
   "players": [
     {
+      "name": "Andrea Barbon",
+      "number": null,
+      "position": "goalkeeper",
+      "position_label": "Portiere",
+      "stats": {
+        "appearances": "1",
+        "goals": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "motm": 0
+      }
+    },
+    {
       "name": "Giacomo Signorello",
       "number": null,
       "position": "goalkeeper",
@@ -263,7 +276,7 @@
       "position": "goalkeeper",
       "position_label": "Portiere",
       "stats": {
-        "appearances": "5",
+        "appearances": "6",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -276,7 +289,7 @@
       "position": "goalkeeper",
       "position_label": "Portiere",
       "stats": {
-        "appearances": "5",
+        "appearances": "6",
         "goals": 1,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -302,7 +315,7 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "7",
+        "appearances": "8",
         "goals": 0,
         "yellow_cards": 1,
         "red_cards": 0,
@@ -315,7 +328,7 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "7",
+        "appearances": "8",
         "goals": 5,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -328,7 +341,7 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "4",
+        "appearances": "5",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -354,7 +367,7 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "5",
+        "appearances": "6",
         "goals": 0,
         "yellow_cards": 1,
         "red_cards": 0,
@@ -367,7 +380,7 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "4",
+        "appearances": "5",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -406,8 +419,8 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "6",
-        "goals": 2,
+        "appearances": "7",
+        "goals": 3,
         "yellow_cards": 0,
         "red_cards": 0,
         "motm": 0
@@ -419,8 +432,8 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "5",
-        "goals": 8,
+        "appearances": "6",
+        "goals": 9,
         "yellow_cards": 1,
         "red_cards": 0,
         "motm": 3
@@ -445,7 +458,7 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "7",
+        "appearances": "8",
         "goals": 0,
         "yellow_cards": 2,
         "red_cards": 0,
@@ -458,7 +471,7 @@
       "position": "forward",
       "position_label": "Attaccante",
       "stats": {
-        "appearances": "4",
+        "appearances": "5",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -484,7 +497,7 @@
       "position": "forward",
       "position_label": "Attaccante",
       "stats": {
-        "appearances": "5",
+        "appearances": "6",
         "goals": 1,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -497,7 +510,7 @@
       "position": "forward",
       "position_label": "Attaccante",
       "stats": {
-        "appearances": "5",
+        "appearances": "6",
         "goals": 1,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -546,12 +559,6 @@
   ],
   "upcoming_matches": [
     {
-      "date": "2026-11-30T20:00:54",
-      "title": "SCHIERATISSIMI vs NOVA UNITED",
-      "opponent": "SCHIERATISSIMI",
-      "league": "serie-c-2026-2027"
-    },
-    {
       "date": "2026-12-10T20:00:08",
       "title": "TREVISO UNITED vs NOVA UNITED",
       "opponent": "TREVISO UNITED",
@@ -579,6 +586,12 @@
       "date": "2027-01-25T22:00:15",
       "title": "NOVA UNITED vs GENESIS",
       "opponent": "GENESIS",
+      "league": "serie-c-2026-2027"
+    },
+    {
+      "date": "2027-02-05T22:00:02",
+      "title": "BOCA BOYS vs NOVA UNITED",
+      "opponent": "BOCA BOYS",
       "league": "serie-c-2026-2027"
     }
   ],
