@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:46:55.886011+00:00",
+  "generated_at": "2026-12-10T20:24:52.712432+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -559,12 +559,6 @@
   ],
   "upcoming_matches": [
     {
-      "date": "2026-12-10T20:00:08",
-      "title": "TREVISO UNITED vs NOVA UNITED",
-      "opponent": "TREVISO UNITED",
-      "league": "coppa-italia-treviso-2027"
-    },
-    {
       "date": "2026-12-14T22:00:05",
       "title": "HELLAS MADONNA vs NOVA UNITED",
       "opponent": "HELLAS MADONNA",
@@ -592,6 +586,12 @@
       "date": "2027-02-05T22:00:02",
       "title": "BOCA BOYS vs NOVA UNITED",
       "opponent": "BOCA BOYS",
+      "league": "serie-c-2026-2027"
+    },
+    {
+      "date": "2027-02-12T22:00:43",
+      "title": "VIDOR DE JANEIRO vs NOVA UNITED",
+      "opponent": "VIDOR DE JANEIRO",
       "league": "serie-c-2026-2027"
     }
   ],
