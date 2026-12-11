@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:24:43.457521+00:00",
+  "generated_at": "2026-12-11T10:42:32.467263+00:00",
   "source": "https://calciotto.tv/classifica-serie-a-2026-2027/",
   "team": {
     "name": "TREVISO UNITED",
@@ -416,12 +416,12 @@
       }
     },
     {
-      "name": "Alexis Yara",
+      "name": "Alessandro Nardin",
       "number": null,
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "1",
+        "appearances": "0",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -474,19 +474,6 @@
       "position_label": "Centrocampista",
       "stats": {
         "appearances": "0",
-        "goals": 0,
-        "yellow_cards": 0,
-        "red_cards": 0,
-        "motm": 0
-      }
-    },
-    {
-      "name": "Martino Tonolo",
-      "number": null,
-      "position": "midfielder",
-      "position_label": "Centrocampista",
-      "stats": {
-        "appearances": "3",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -582,19 +569,6 @@
         "yellow_cards": 0,
         "red_cards": 0,
         "motm": 0
-      }
-    },
-    {
-      "name": "Sergio Cosentino",
-      "number": null,
-      "position": "forward",
-      "position_label": "Attaccante",
-      "stats": {
-        "appearances": "2",
-        "goals": 3,
-        "yellow_cards": 1,
-        "red_cards": 0,
-        "motm": 1
       }
     }
   ],
