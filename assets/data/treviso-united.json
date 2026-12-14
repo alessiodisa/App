@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:17:00.084132+00:00",
+  "generated_at": "2026-12-14T14:59:49.253222+00:00",
   "source": "https://calciotto.tv/classifica-serie-a-2026-2027/",
   "team": {
     "name": "TREVISO UNITED",
@@ -299,6 +299,19 @@
       }
     },
     {
+      "name": "Andrea Bortoluzzi",
+      "number": null,
+      "position": "defender",
+      "position_label": "Difensore",
+      "stats": {
+        "appearances": "0",
+        "goals": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "motm": 0
+      }
+    },
+    {
       "name": "Christian Cappelletto",
       "number": null,
       "position": "defender",
@@ -468,6 +481,19 @@
       }
     },
     {
+      "name": "Francesco Mariano",
+      "number": null,
+      "position": "midfielder",
+      "position_label": "Centrocampista",
+      "stats": {
+        "appearances": "0",
+        "goals": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "motm": 0
+      }
+    },
+    {
       "name": "Luca Cervi",
       "number": null,
       "position": "midfielder",
@@ -527,6 +553,19 @@
       "stats": {
         "appearances": "5",
         "goals": 1,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "motm": 0
+      }
+    },
+    {
+      "name": "Alessandro Pasqualetti",
+      "number": null,
+      "position": "forward",
+      "position_label": "Attaccante",
+      "stats": {
+        "appearances": "0",
+        "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
         "motm": 0
