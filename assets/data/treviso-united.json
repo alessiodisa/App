@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:59:49.253222+00:00",
+  "generated_at": "2026-12-16T05:20:01.045699+00:00",
   "source": "https://calciotto.tv/classifica-serie-a-2026-2027/",
   "team": {
     "name": "TREVISO UNITED",
@@ -119,8 +119,22 @@
       "is_home_team": false
     },
     {
-      "team_id": 192,
+      "team_id": 25070,
       "pos": 9,
+      "name": "REAL SANTA MARIA",
+      "pts": "16",
+      "played": "13",
+      "wins": "5",
+      "draws": "1",
+      "losses": "7",
+      "for": "30",
+      "against": "39",
+      "gd": "-9",
+      "is_home_team": false
+    },
+    {
+      "team_id": 192,
+      "pos": 10,
       "name": "ATHLETIC DINAMO",
       "pts": "15",
       "played": "12",
@@ -130,20 +144,6 @@
       "for": "24",
       "against": "32",
       "gd": "-8",
-      "is_home_team": false
-    },
-    {
-      "team_id": 25070,
-      "pos": 10,
-      "name": "REAL SANTA MARIA",
-      "pts": "15",
-      "played": "12",
-      "wins": "5",
-      "draws": "0",
-      "losses": "7",
-      "for": "26",
-      "against": "35",
-      "gd": "-9",
       "is_home_team": false
     },
     {
@@ -164,13 +164,13 @@
       "team_id": 20446,
       "pos": 12,
       "name": "NEXT DINAMO",
-      "pts": "11",
-      "played": "12",
+      "pts": "12",
+      "played": "13",
       "wins": "3",
-      "draws": "2",
+      "draws": "3",
       "losses": "7",
-      "for": "19",
-      "against": "28",
+      "for": "23",
+      "against": "32",
       "gd": "-9",
       "is_home_team": false
     },

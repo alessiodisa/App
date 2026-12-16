@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:59:57.141106+00:00",
+  "generated_at": "2026-12-16T05:20:11.040460+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -38,47 +38,33 @@
       "team_id": 30187,
       "pos": 3,
       "name": "NOVA UNITED",
-      "pts": "16",
-      "played": "8",
-      "wins": "5",
+      "pts": "19",
+      "played": "9",
+      "wins": "6",
       "draws": "1",
       "losses": "2",
-      "for": "25",
-      "against": "17",
-      "gd": "8",
+      "for": "32",
+      "against": "18",
+      "gd": "14",
       "is_home_team": true
     },
     {
       "team_id": 30194,
       "pos": 4,
       "name": "SCHIERATISSIMI",
-      "pts": "13",
-      "played": "8",
-      "wins": "4",
+      "pts": "16",
+      "played": "9",
+      "wins": "5",
       "draws": "1",
       "losses": "3",
-      "for": "30",
-      "against": "22",
-      "gd": "8",
-      "is_home_team": false
-    },
-    {
-      "team_id": 30190,
-      "pos": 5,
-      "name": "HELLAS MADONNA",
-      "pts": "13",
-      "played": "8",
-      "wins": "4",
-      "draws": "1",
-      "losses": "3",
-      "for": "27",
+      "for": "33",
       "against": "24",
-      "gd": "3",
+      "gd": "9",
       "is_home_team": false
     },
     {
       "team_id": 30198,
-      "pos": 6,
+      "pos": 5,
       "name": "VIRTUS SBI",
       "pts": "13",
       "played": "8",
@@ -88,6 +74,20 @@
       "for": "20",
       "against": "17",
       "gd": "3",
+      "is_home_team": false
+    },
+    {
+      "team_id": 30190,
+      "pos": 6,
+      "name": "HELLAS MADONNA",
+      "pts": "13",
+      "played": "9",
+      "wins": "4",
+      "draws": "1",
+      "losses": "4",
+      "for": "28",
+      "against": "31",
+      "gd": "-3",
       "is_home_team": false
     },
     {
@@ -109,13 +109,13 @@
       "pos": 8,
       "name": "JAGERBOMBERS",
       "pts": "11",
-      "played": "8",
+      "played": "9",
       "wins": "3",
       "draws": "2",
-      "losses": "3",
-      "for": "22",
-      "against": "19",
-      "gd": "3",
+      "losses": "4",
+      "for": "24",
+      "against": "22",
+      "gd": "2",
       "is_home_team": false
     },
     {
@@ -224,7 +224,7 @@
       "position": "goalkeeper",
       "position_label": "Portiere",
       "stats": {
-        "appearances": "1",
+        "appearances": "2",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -276,7 +276,7 @@
       "position": "goalkeeper",
       "position_label": "Portiere",
       "stats": {
-        "appearances": "6",
+        "appearances": "7",
         "goals": 0,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -289,7 +289,7 @@
       "position": "goalkeeper",
       "position_label": "Portiere",
       "stats": {
-        "appearances": "6",
+        "appearances": "7",
         "goals": 1,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -315,9 +315,9 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "8",
+        "appearances": "9",
         "goals": 0,
-        "yellow_cards": 1,
+        "yellow_cards": 2,
         "red_cards": 0,
         "motm": 0
       }
@@ -328,7 +328,7 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "8",
+        "appearances": "9",
         "goals": 5,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -367,7 +367,7 @@
       "position": "defender",
       "position_label": "Difensore",
       "stats": {
-        "appearances": "6",
+        "appearances": "7",
         "goals": 0,
         "yellow_cards": 1,
         "red_cards": 0,
@@ -380,11 +380,11 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "5",
-        "goals": 0,
+        "appearances": "6",
+        "goals": 2,
         "yellow_cards": 0,
         "red_cards": 0,
-        "motm": 0
+        "motm": 1
       }
     },
     {
@@ -419,7 +419,7 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "7",
+        "appearances": "8",
         "goals": 3,
         "yellow_cards": 0,
         "red_cards": 0,
@@ -432,8 +432,8 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "6",
-        "goals": 9,
+        "appearances": "7",
+        "goals": 11,
         "yellow_cards": 1,
         "red_cards": 0,
         "motm": 3
@@ -458,7 +458,7 @@
       "position": "midfielder",
       "position_label": "Centrocampista",
       "stats": {
-        "appearances": "8",
+        "appearances": "9",
         "goals": 0,
         "yellow_cards": 2,
         "red_cards": 0,
@@ -497,8 +497,8 @@
       "position": "forward",
       "position_label": "Attaccante",
       "stats": {
-        "appearances": "6",
-        "goals": 1,
+        "appearances": "7",
+        "goals": 3,
         "yellow_cards": 0,
         "red_cards": 0,
         "motm": 0
@@ -536,9 +536,9 @@
       "position": "forward",
       "position_label": "Attaccante",
       "stats": {
-        "appearances": "5",
-        "goals": 1,
-        "yellow_cards": 0,
+        "appearances": "6",
+        "goals": 2,
+        "yellow_cards": 1,
         "red_cards": 0,
         "motm": 1
       }
@@ -558,12 +558,6 @@
     }
   ],
   "upcoming_matches": [
-    {
-      "date": "2026-12-14T22:00:05",
-      "title": "HELLAS MADONNA vs NOVA UNITED",
-      "opponent": "HELLAS MADONNA",
-      "league": "serie-c-2026-2027"
-    },
     {
       "date": "2027-01-13T20:00:25",
       "title": "NOVA UNITED vs A.C. OSPEDALETTO",
@@ -592,6 +586,12 @@
       "date": "2027-02-12T22:00:43",
       "title": "VIDOR DE JANEIRO vs NOVA UNITED",
       "opponent": "VIDOR DE JANEIRO",
+      "league": "serie-c-2026-2027"
+    },
+    {
+      "date": "2027-02-15T20:00:54",
+      "title": "NOVA UNITED vs ASD ALBAREDO INSIEME",
+      "opponent": "ASD ALBAREDO INSIEME",
       "league": "serie-c-2026-2027"
     }
   ],
