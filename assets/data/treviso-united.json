@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:25:51.311722+00:00",
+  "generated_at": "2026-12-16T23:17:25.943092+00:00",
   "source": "https://calciotto.tv/classifica-serie-a-2026-2027/",
   "team": {
     "name": "TREVISO UNITED",
@@ -7,8 +7,22 @@
   },
   "standings": [
     {
-      "team_id": 16523,
+      "team_id": 189,
       "pos": 1,
+      "name": "F.C. CA’NELSON",
+      "pts": "30",
+      "played": "13",
+      "wins": "10",
+      "draws": "0",
+      "losses": "3",
+      "for": "36",
+      "against": "17",
+      "gd": "19",
+      "is_home_team": false
+    },
+    {
+      "team_id": 16523,
+      "pos": 2,
       "name": "F.C. BORUSSIA PORCMUND",
       "pts": "28",
       "played": "12",
@@ -22,7 +36,7 @@
     },
     {
       "team_id": 52,
-      "pos": 2,
+      "pos": 3,
       "name": "QUINTO TEAM",
       "pts": "27",
       "played": "12",
@@ -32,20 +46,6 @@
       "for": "51",
       "against": "30",
       "gd": "21",
-      "is_home_team": false
-    },
-    {
-      "team_id": 189,
-      "pos": 3,
-      "name": "F.C. CA’NELSON",
-      "pts": "27",
-      "played": "12",
-      "wins": "9",
-      "draws": "0",
-      "losses": "3",
-      "for": "34",
-      "against": "16",
-      "gd": "18",
       "is_home_team": false
     },
     {
@@ -207,13 +207,13 @@
       "pos": 15,
       "name": "A.c. ATLETICO PAPATO",
       "pts": "8",
-      "played": "12",
+      "played": "13",
       "wins": "2",
       "draws": "2",
-      "losses": "8",
-      "for": "16",
-      "against": "34",
-      "gd": "-18",
+      "losses": "9",
+      "for": "17",
+      "against": "36",
+      "gd": "-19",
       "is_home_team": false
     },
     {

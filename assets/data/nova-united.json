@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:26:00.898823+00:00",
+  "generated_at": "2026-12-16T23:17:33.805991+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -49,8 +49,22 @@
       "is_home_team": true
     },
     {
-      "team_id": 30194,
+      "team_id": 30198,
       "pos": 4,
+      "name": "VIRTUS SBI",
+      "pts": "16",
+      "played": "9",
+      "wins": "5",
+      "draws": "1",
+      "losses": "3",
+      "for": "27",
+      "against": "17",
+      "gd": "10",
+      "is_home_team": false
+    },
+    {
+      "team_id": 30194,
+      "pos": 5,
       "name": "SCHIERATISSIMI",
       "pts": "16",
       "played": "9",
@@ -60,20 +74,6 @@
       "for": "33",
       "against": "24",
       "gd": "9",
-      "is_home_team": false
-    },
-    {
-      "team_id": 30198,
-      "pos": 5,
-      "name": "VIRTUS SBI",
-      "pts": "13",
-      "played": "8",
-      "wins": "4",
-      "draws": "1",
-      "losses": "3",
-      "for": "20",
-      "against": "17",
-      "gd": "3",
       "is_home_team": false
     },
     {
@@ -161,31 +161,31 @@
       "is_home_team": false
     },
     {
-      "team_id": 30345,
+      "team_id": 30191,
       "pos": 12,
-      "name": "VIDOR DE JANEIRO",
+      "name": "EIGHTSIDE",
       "pts": "7",
-      "played": "8",
+      "played": "9",
       "wins": "2",
       "draws": "1",
-      "losses": "5",
-      "for": "17",
-      "against": "38",
-      "gd": "-21",
+      "losses": "6",
+      "for": "20",
+      "against": "33",
+      "gd": "-13",
       "is_home_team": false
     },
     {
-      "team_id": 30191,
+      "team_id": 30345,
       "pos": 13,
-      "name": "EIGHTSIDE",
-      "pts": "4",
-      "played": "8",
-      "wins": "1",
+      "name": "VIDOR DE JANEIRO",
+      "pts": "7",
+      "played": "9",
+      "wins": "2",
       "draws": "1",
       "losses": "6",
-      "for": "14",
-      "against": "31",
-      "gd": "-17",
+      "for": "17",
+      "against": "45",
+      "gd": "-28",
       "is_home_team": false
     },
     {
@@ -193,13 +193,13 @@
       "pos": 14,
       "name": "A.C. OSPEDALETTO",
       "pts": "3",
-      "played": "8",
+      "played": "9",
       "wins": "1",
       "draws": "0",
-      "losses": "7",
-      "for": "15",
-      "against": "29",
-      "gd": "-14",
+      "losses": "8",
+      "for": "17",
+      "against": "35",
+      "gd": "-18",
       "is_home_team": false
     },
     {
