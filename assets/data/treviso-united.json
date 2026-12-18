@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:55:29.777425+00:00",
+  "generated_at": "2026-12-18T21:24:05.929875+00:00",
   "source": "https://calciotto.tv/classifica-serie-a-2026-2027/",
   "team": {
     "name": "TREVISO UNITED",
@@ -119,8 +119,22 @@
       "is_home_team": false
     },
     {
-      "team_id": 185,
+      "team_id": 20412,
       "pos": 9,
+      "name": "MIDNIGHT",
+      "pts": "16",
+      "played": "13",
+      "wins": "5",
+      "draws": "1",
+      "losses": "7",
+      "for": "30",
+      "against": "32",
+      "gd": "-2",
+      "is_home_team": false
+    },
+    {
+      "team_id": 185,
+      "pos": 10,
       "name": "G.S.A. MONTEBELLUNA",
       "pts": "16",
       "played": "13",
@@ -134,7 +148,7 @@
     },
     {
       "team_id": 25070,
-      "pos": 10,
+      "pos": 11,
       "name": "REAL SANTA MARIA",
       "pts": "16",
       "played": "13",
@@ -144,20 +158,6 @@
       "for": "30",
       "against": "39",
       "gd": "-9",
-      "is_home_team": false
-    },
-    {
-      "team_id": 20412,
-      "pos": 11,
-      "name": "MIDNIGHT",
-      "pts": "13",
-      "played": "12",
-      "wins": "4",
-      "draws": "1",
-      "losses": "7",
-      "for": "27",
-      "against": "31",
-      "gd": "-4",
       "is_home_team": false
     },
     {
@@ -193,13 +193,13 @@
       "pos": 14,
       "name": "CARMELITEAM",
       "pts": "10",
-      "played": "12",
+      "played": "13",
       "wins": "3",
       "draws": "1",
-      "losses": "8",
-      "for": "31",
-      "against": "45",
-      "gd": "-14",
+      "losses": "9",
+      "for": "32",
+      "against": "48",
+      "gd": "-16",
       "is_home_team": false
     },
     {

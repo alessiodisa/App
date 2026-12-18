@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:55:32.452041+00:00",
+  "generated_at": "2026-12-18T21:24:13.525011+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -7,8 +7,22 @@
   },
   "standings": [
     {
-      "team_id": 30189,
+      "team_id": 30199,
       "pos": 1,
+      "name": "31036",
+      "pts": "24",
+      "played": "9",
+      "wins": "8",
+      "draws": "0",
+      "losses": "1",
+      "for": "46",
+      "against": "11",
+      "gd": "35",
+      "is_home_team": false
+    },
+    {
+      "team_id": 30189,
+      "pos": 2,
       "name": "GENESIS",
       "pts": "24",
       "played": "9",
@@ -18,20 +32,6 @@
       "for": "35",
       "against": "10",
       "gd": "25",
-      "is_home_team": false
-    },
-    {
-      "team_id": 30199,
-      "pos": 2,
-      "name": "31036",
-      "pts": "21",
-      "played": "8",
-      "wins": "7",
-      "draws": "0",
-      "losses": "1",
-      "for": "38",
-      "against": "8",
-      "gd": "30",
       "is_home_team": false
     },
     {
@@ -151,13 +151,13 @@
       "pos": 11,
       "name": "BOCA BOYS",
       "pts": "9",
-      "played": "8",
+      "played": "9",
       "wins": "3",
       "draws": "0",
-      "losses": "5",
-      "for": "19",
-      "against": "27",
-      "gd": "-8",
+      "losses": "6",
+      "for": "22",
+      "against": "35",
+      "gd": "-13",
       "is_home_team": false
     },
     {
