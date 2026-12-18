@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:58:05.409617+00:00",
+  "generated_at": "2026-12-18T00:06:50.870761+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -7,8 +7,22 @@
   },
   "standings": [
     {
-      "team_id": 30199,
+      "team_id": 30189,
       "pos": 1,
+      "name": "GENESIS",
+      "pts": "24",
+      "played": "9",
+      "wins": "8",
+      "draws": "0",
+      "losses": "1",
+      "for": "35",
+      "against": "10",
+      "gd": "25",
+      "is_home_team": false
+    },
+    {
+      "team_id": 30199,
+      "pos": 2,
       "name": "31036",
       "pts": "21",
       "played": "8",
@@ -18,20 +32,6 @@
       "for": "38",
       "against": "8",
       "gd": "30",
-      "is_home_team": false
-    },
-    {
-      "team_id": 30189,
-      "pos": 2,
-      "name": "GENESIS",
-      "pts": "21",
-      "played": "8",
-      "wins": "7",
-      "draws": "0",
-      "losses": "1",
-      "for": "33",
-      "against": "10",
-      "gd": "23",
       "is_home_team": false
     },
     {
@@ -123,13 +123,13 @@
       "pos": 9,
       "name": "CALCIOTTO LEVADA",
       "pts": "10",
-      "played": "8",
+      "played": "9",
       "wins": "3",
       "draws": "1",
-      "losses": "4",
+      "losses": "5",
       "for": "25",
-      "against": "27",
-      "gd": "-2",
+      "against": "29",
+      "gd": "-4",
       "is_home_team": false
     },
     {
