@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:24:13.525011+00:00",
+  "generated_at": "2026-12-19T00:57:18.495865+00:00",
   "source": "https://calciotto.tv/team/nova-united/",
   "team": {
     "name": "NOVA UNITED",
@@ -91,22 +91,36 @@
       "is_home_team": false
     },
     {
-      "team_id": 30197,
+      "team_id": 30196,
       "pos": 7,
+      "name": "ASD ALBAREDO INSIEME",
+      "pts": "13",
+      "played": "9",
+      "wins": "4",
+      "draws": "1",
+      "losses": "4",
+      "for": "19",
+      "against": "27",
+      "gd": "-8",
+      "is_home_team": false
+    },
+    {
+      "team_id": 30197,
+      "pos": 8,
       "name": "MONIGO FC",
       "pts": "12",
-      "played": "8",
+      "played": "9",
       "wins": "4",
       "draws": "0",
-      "losses": "4",
-      "for": "20",
-      "against": "27",
-      "gd": "-7",
+      "losses": "5",
+      "for": "22",
+      "against": "30",
+      "gd": "-8",
       "is_home_team": false
     },
     {
       "team_id": 30192,
-      "pos": 8,
+      "pos": 9,
       "name": "JAGERBOMBERS",
       "pts": "11",
       "played": "9",
@@ -120,7 +134,7 @@
     },
     {
       "team_id": 30188,
-      "pos": 9,
+      "pos": 10,
       "name": "CALCIOTTO LEVADA",
       "pts": "10",
       "played": "9",
@@ -130,20 +144,6 @@
       "for": "25",
       "against": "29",
       "gd": "-4",
-      "is_home_team": false
-    },
-    {
-      "team_id": 30196,
-      "pos": 10,
-      "name": "ASD ALBAREDO INSIEME",
-      "pts": "10",
-      "played": "8",
-      "wins": "3",
-      "draws": "1",
-      "losses": "4",
-      "for": "16",
-      "against": "25",
-      "gd": "-9",
       "is_home_team": false
     },
     {
